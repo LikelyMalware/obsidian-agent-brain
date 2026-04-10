@@ -1,0 +1,15 @@
+# Obsidian — device-specific, changes constantly
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Smart Connections — large embedding files, regenerable on any device
+.smart-env/
+
+# macOS
+.DS_Store
+
+# Obsidian trash
+.trash/
+
+# iCloud placeholder files
+*.icloud
